@@ -1,2 +1,6 @@
 # oep-index v1
-hello|1.0|229|effd49474f42a595|https://github.com/DrEpstein/onnte-repo/releases/download/pool/hello-1.0.oep|Test native oep package
+rjakfis|1.0|62451|3247e418f0ec243d|https://github.com/DrEpstein/onnte-repo/releases/download/pool/rjakfis-1.0.oep|Rjakfis (C source)|usr/src/rjakfis/build.sh
+hello|1.0|229|effd49474f42a595|https://github.com/DrEpstein/onnte-repo/releases/download/pool/hello-1.0.oep|Test native oep package|-
+rentooldu-2d|1.0|182925|db60798d7b122417|https://github.com/DrEpstein/onnte-repo/releases/download/pool/rentooldu-2d-1.0.oep|RentoolDu 2D (Befunge-98 source)|usr/src/rentooldu-2d/build.sh
+rentooldu|1.0|39615|a31fbcac4714ddf1|https://github.com/DrEpstein/onnte-repo/releases/download/pool/rentooldu-1.0.oep|RentoolDu (C source)|usr/src/rentooldu/build.sh
+rjakfis-ats2|1.0|49842|302c565529917513|https://github.com/DrEpstein/onnte-repo/releases/download/pool/rjakfis-ats2-1.0.oep|Rjakfis (ATS2 source)|usr/src/rjakfis-ats2/Makefile
